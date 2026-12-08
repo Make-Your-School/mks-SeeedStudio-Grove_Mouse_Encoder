@@ -41,7 +41,8 @@ void loop() {
         } else {
             position++;
         }
-        Serial.print("Position: ");
+        // Name:Wert, mit Komma getrennt - so versteht es auch der Serielle Plotter
+        Serial.print("Position:");
         Serial.println(position);
     }
     letztesSignalA = signalA;
