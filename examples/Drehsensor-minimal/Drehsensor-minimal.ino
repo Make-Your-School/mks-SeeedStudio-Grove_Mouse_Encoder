@@ -1,5 +1,6 @@
 // minimal Beispiel um einen Maus Encoder auszulesen.
 // für eine Anleitung schaue in die readme.md Datei.
+// Bauteil: mks-SeeedStudio-Grove_Mouse_Encoder
 
 // basiert auf: Read Quadrature Encoder
 // Sketch by max wolf / www.meso.net
