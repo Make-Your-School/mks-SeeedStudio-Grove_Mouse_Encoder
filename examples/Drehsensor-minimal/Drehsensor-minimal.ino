@@ -24,7 +24,7 @@ void setup() {
         1;
     }
     delay(500);
-    Serial.println("Grove_Mouse_Encoder_minimal.ino");
+    Serial.println("Drehsensor-minimal.ino");
 
     pinMode(signalAPin, INPUT);
     pinMode(signalBPin, INPUT);
